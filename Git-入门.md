@@ -1,8 +1,11 @@
 ### 1.下载并安装 Git for Windows
 
->[https://git-for-windows.github.io/](https://git-for-windows.github.io/)
+>[Git for Windows 官网](https://git-for-windows.github.io/)
 
 ### 2.在GitHub上创建仓库并克隆到本地
+![](https://raw.githubusercontent.com/Doanythings/helloguide/master/images/1.2.1.png)
+![](https://raw.githubusercontent.com/Doanythings/helloguide/master/images/1.2.2.png)
+![](https://raw.githubusercontent.com/Doanythings/helloguide/master/images/1.2.3.png)
 
 ### 3.修改仓库并提交
 
