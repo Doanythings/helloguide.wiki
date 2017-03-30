@@ -16,7 +16,7 @@
     这一步很重要，不要忽略
 
 ### 3.在GitHub上创建仓库并克隆到本地
-查考[从远程库克隆 - 廖雪峰的官方网站](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000/001375233990231ac8cf32ef1b24887a5209f83e01cb94b000)
+* 查考[从远程库克隆 - 廖雪峰的官方网站](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000/001375233990231ac8cf32ef1b24887a5209f83e01cb94b000)
 
 1. 登录 GitHub，新建一个仓库  
 <img src="https://raw.githubusercontent.com/Doanythings/helloguide/master/images/1.3.1.png" width=500>
@@ -24,8 +24,18 @@
 2. 填写仓库的名称  
 <img src="https://raw.githubusercontent.com/Doanythings/helloguide/master/images/1.3.2.png" width=500>
 
-3. 如下图，新仓库已经创建好了  
+3. 如下图，新仓库已经创建好了。同时GitHub给出了仓库地址 (图中为：```git@github.com:gitlearn/helloworld.git```)  
 <img src="https://raw.githubusercontent.com/Doanythings/helloguide/master/images/1.3.3.png" width=500>
+
+4. 把仓库克隆到本地  
+    切换bash工作目录到你要存放仓库的文件夹，如桌面
+    ```bash
+    cd ~/Desktop
+    ```
+    用 git clone 命令克隆仓库 (以下仓库地址换成你的仓库)
+    ```bash
+    git clone git@github.com:gitlearn/helloworld.git
+    ```
 
 ### 4.修改仓库并提交
 
