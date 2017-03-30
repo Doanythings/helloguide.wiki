@@ -12,6 +12,7 @@
     ```bash
     git config --global user.name "Your Name"
     git config --global user.email "email@example.com"
+    git config --global push.default simple
     ```
 
     注意：命令中 ```Your Name``` 和 ```email@example.com``` 用你的 GitHub 用户名和邮箱代替
